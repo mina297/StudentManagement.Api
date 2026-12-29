@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 580" role="img" aria-labelledby="t d">
+  <title id="t">Student Management API</title>
+  <desc id="d">A request for student 1 leaves a blank student card, passes through the controller, service and EF Core to SQL Server, and returns to fill the card with Sara Ahmed, age 21, Computer Science.</desc>
+  <style>
+    .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, Menlo, "Liberation Mono", monospace; }
+    .title { font-size: 88px; font-weight: 700; letter-spacing: -2.5px; fill: #fbf5e6; }
+    .sub { font-size: 29px; fill: #b9d3c5; }
+    .layer { fill: #1d4d3c; stroke: #3b7560; stroke-width: 2; }
+    .lit { fill: #2b6a53; stroke: #f4b740; stroke-width: 3; opacity: 0; }
+    .name { font-size: 24px; font-weight: 600; fill: #fbf5e6; text-anchor: middle; }
+    .role { font-size: 21px; fill: #b9d3c5; text-anchor: middle; }
+    .lane { fill: none; stroke: #6fa38d; stroke-width: 3; stroke-dasharray: 2 10; stroke-linecap: round; }
+    .key { font-size: 19px; fill: #6d6a58; }
+    .val { font-size: 27px; font-weight: 600; fill: #173d30; }
+    .blank { fill: #e6dcc0; opacity: 0; }
+
+    /* With no animation the finished card is shown. */
+    .packet { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .packet { animation: travel 9s linear infinite; }
+      .out { animation: outbound 9s step-end infinite; }
+      .back { animation: inbound 9s step-end infinite; }
+      .l1 { animation: l1 9s linear infinite; }
+      .l2 { animation: l2 9s linear infinite; }
+      .l3 { animation: l3 9s linear infinite; }
+      .l4 { animation: l4 9s linear infinite; }
+      .f1 { animation: f1 9s ease-out infinite; }
+      .f2 { animation: f2 9s ease-out infinite; }
+      .f3 { animation: f3 9s ease-out infinite; }
+      .blank { animation: blank 9s linear infinite; }
+      .stamp { animation: stamp 9s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    }
+
+    @keyframes travel {
+      0%, 4%  { transform: translate(464px, 345px); opacity: 0; }
+      6%      { transform: translate(464px, 345px); opacity: 1; }
+      34%     { transform: translate(1190px, 345px); }
+      39%     { transform: translate(1190px, 455px); }
+      66%     { transform: translate(464px, 455px); opacity: 1; }
+      68%, 100% { transform: translate(464px, 455px); opacity: 0; }
+    }
+    @keyframes outbound { 0% { opacity: 1; } 36.5% { opacity: 0; } }
+    @keyframes inbound  { 0% { opacity: 0; } 36.5% { opacity: 1; } }
+
+    @keyframes l1 { 0%, 8.7% { opacity: 0; } 12% { opacity: 1; } 15.4%, 57% { opacity: 0; } 60.2% { opacity: 1; } 63.4%, 100% { opacity: 0; } }
+    @keyframes l2 { 0%, 15.4% { opacity: 0; } 18.8% { opacity: 1; } 22.2%, 50.5% { opacity: 0; } 53.7% { opacity: 1; } 57%, 100% { opacity: 0; } }
+    @keyframes l3 { 0%, 22.2% { opacity: 0; } 25.5% { opacity: 1; } 28.9%, 44% { opacity: 0; } 47.2% { opacity: 1; } 50.5%, 100% { opacity: 0; } }
+    @keyframes l4 { 0%, 28.9% { opacity: 0; } 32%, 41% { opacity: 1; } 44%, 100% { opacity: 0; } }
+
+    @keyframes blank { 0% { opacity: 0; } 3%, 66% { opacity: 1; } 70%, 100% { opacity: 0; } }
+    @keyframes f1 { 0% { opacity: 1; } 3%, 66% { opacity: 0; } 69%, 100% { opacity: 1; } }
+    @keyframes f2 { 0% { opacity: 1; } 3%, 68% { opacity: 0; } 71%, 100% { opacity: 1; } }
+    @keyframes f3 { 0% { opacity: 1; } 3%, 70% { opacity: 0; } 73%, 100% { opacity: 1; } }
+    @keyframes stamp {
+      0% { opacity: 1; transform: scale(1); }
+      3%, 74% { opacity: 0; transform: scale(1.7); }
+      77%, 100% { opacity: 1; transform: scale(1); }
+    }
+  </style>
+
+  <rect width="1280" height="580" rx="24" fill="#12382b"/>
+
+  <text class="sans title" x="60" y="122">Student Management API</text>
+  <text class="sans sub" x="64" y="174">One request, four layers, and a student record on the way back.</text>
+
+  <!-- Lanes -->
+  <path class="lane" d="M464 345 H1190 V455 H464"/>
+
+  <!-- Layers -->
+  <g class="sans">
+    <rect class="layer" x="548" y="230" width="146" height="290" rx="14"/>
+    <rect class="layer" x="722" y="230" width="146" height="290" rx="14"/>
+    <rect class="layer" x="896" y="230" width="146" height="290" rx="14"/>
+    <rect class="layer" x="1070" y="230" width="146" height="290" rx="14"/>
+
+    <rect class="lit l1" x="548" y="230" width="146" height="290" rx="14"/>
+    <rect class="lit l2" x="722" y="230" width="146" height="290" rx="14"/>
+    <rect class="lit l3" x="896" y="230" width="146" height="290" rx="14"/>
+    <rect class="lit l4" x="1070" y="230" width="146" height="290" rx="14"/>
+
+    <text class="name" x="621" y="280">Controller</text>
+    <text class="name" x="795" y="280">Service</text>
+    <text class="name" x="969" y="280">EF Core</text>
+    <text class="name" x="1143" y="280">SQL Server</text>
+
+    <text class="role" x="621" y="407">routes</text>
+    <text class="role" x="795" y="407">checks</text>
+    <text class="role" x="969" y="407">queries</text>
+    <text class="role" x="1143" y="407">stores</text>
+  </g>
+  <path class="lane" d="M548 345 H1190 V455 H548" opacity=".55"/>
+
+  <!-- Student card -->
+  <rect x="64" y="230" width="400" height="290" rx="18" fill="#fbf5e6"/>
+  <path d="M64 290 V248 a18 18 0 0 1 18 -18 H446 a18 18 0 0 1 18 18 V290 Z" fill="#f4b740"/>
+  <text class="mono" x="88" y="268" font-size="24" font-weight="600" fill="#173d30">GET /api/students/1</text>
+
+  <rect x="88" y="314" width="96" height="118" rx="10" fill="#dcebe2"/>
+  <circle cx="136" cy="357" r="20" fill="#2b6a53"/>
+  <path d="M100 432 c0 -32 16 -46 36 -46 s36 14 36 46 Z" fill="#2b6a53"/>
+
+  <g class="sans">
+    <text class="key" x="208" y="330">Name</text>
+    <text class="key" x="208" y="396">Age</text>
+    <text class="key" x="88" y="464">Department</text>
+
+    <rect class="blank" x="208" y="342" width="170" height="20" rx="6"/>
+    <rect class="blank" x="208" y="408" width="54" height="20" rx="6"/>
+    <rect class="blank" x="88" y="476" width="230" height="20" rx="6"/>
+
+    <text class="val f1" x="208" y="361">Sara Ahmed</text>
+    <text class="val f2" x="208" y="427">21</text>
+    <text class="val f3" x="88" y="496">Computer Science</text>
+  </g>
+
+  <g transform="rotate(-9 386 420)">
+    <g class="stamp">
+      <rect x="326" y="396" width="120" height="48" rx="8" fill="none" stroke="#b5432e" stroke-width="4"/>
+      <text class="mono" x="386" y="429" font-size="26" font-weight="700" fill="#b5432e" text-anchor="middle">200 OK</text>
+    </g>
+  </g>
+
+  <!-- Travelling packet: amber on the way out, cream on the way back -->
+  <g class="packet">
+    <rect class="out" x="-19" y="-13" width="38" height="26" rx="7" fill="#f4b740"/>
+    <rect class="back" x="-19" y="-13" width="38" height="26" rx="7" fill="#fbf5e6"/>
+  </g>
+</svg>
